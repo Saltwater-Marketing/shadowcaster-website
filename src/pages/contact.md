@@ -17,7 +17,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-2025-12-16t230453-513.webp
     form_heading: Message Us
-    form_text: "Use the form below to request a trip or ask a question. Please include:"
+    form_text: "Use the form below to request a trip or ask a question. Please include your preferred date(s), number of anglers and desired trip length."
     call_text: Fastest for same-day questions or last-minute openings.
   - type: map
     bg: photo
