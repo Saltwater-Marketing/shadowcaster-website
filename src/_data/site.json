@@ -18,8 +18,7 @@
   "copyright": "Copyright © Captain John Smouse",
   "default_image": "/images/group-61-3-2.webp",
   "tracking": {
-    "gtm": "GTM-P3JBGWXK",
-    "google_tag": "GT-K8K3Z538"
+    "gtm": "GTM-P3JBGWXK"
   },
   "nav": [
     { "label": "About", "url": "/about/" },
