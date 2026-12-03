@@ -3,9 +3,14 @@
   <div class="form-card">
     <h2>{{ s.form_heading or 'Message Us' }}</h2>
     {{ s.form_text | md | safe }}
-    <form name="contact" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="company">
-      <input type="hidden" name="form-name" value="contact">
-      <p class="sr-only"><label>Leave this empty <input name="company"></label></p>
+    {#- Sent by FormSubmit (formsubmit.co) straight to the email in site.json. The first message
+        after the address changes triggers an "Activate" email to that inbox; click it once. -#}
+    <form name="contact" method="POST" action="https://formsubmit.co/{{ site.email }}">
+      <input type="hidden" name="_subject" value="New trip request from {{ site.url | replace('https://', '') }}">
+      <input type="hidden" name="_next" value="{{ site.url }}/thank-you/">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <p class="sr-only"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <label class="sr-only" for="f-name">Full Name</label><input id="f-name" name="name" placeholder="Full Name" required autocomplete="name">
       <label class="sr-only" for="f-email">Email</label><input id="f-email" type="email" name="email" placeholder="Email" required autocomplete="email">
       <label class="sr-only" for="f-dates">Preferred date(s)</label><input id="f-dates" name="dates" placeholder="Preferred date(s)">
