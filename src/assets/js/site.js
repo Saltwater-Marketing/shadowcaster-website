@@ -116,3 +116,27 @@
     e.preventDefault(); pending = a; load();
   }, true);
 })();
+
+// Contact form: send to FormSubmit in the background, then go straight to our own /thank-you/
+// page (so visitors never see formsubmit.co, and Google Ads can count the thank-you page).
+// If the background send fails for any reason, the form submits the normal way instead.
+(function () {
+  var form = document.querySelector('form[action^="https://formsubmit.co/"]');
+  if (!form || !window.fetch || !window.FormData) return;
+  form.addEventListener('submit', function (e) {
+    if (form.dataset.sending) { e.preventDefault(); return; }
+    e.preventDefault();
+    form.dataset.sending = '1';
+    var btn = form.querySelector('button[type="submit"] span'), label = btn && btn.textContent;
+    if (btn) btn.textContent = 'Sending…';
+    var next = (form.querySelector('[name="_next"]') || {}).value || '/thank-you/';
+    function fallback() { if (btn) btn.textContent = label; form.submit(); }
+    fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (String(d && d.success) !== 'true') return fallback();
+      (window.dataLayer = window.dataLayer || []).push({ event: 'contact_form_submit' });
+      location.href = next;
+    }).catch(fallback);
+  });
+})();
