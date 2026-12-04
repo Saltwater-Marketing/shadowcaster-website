@@ -117,6 +117,23 @@
   }, true);
 })();
 
+// Preferred date field: shows its "Preferred date" placeholder, then becomes a calendar picker
+// as soon as the visitor taps or tabs into it (past dates can't be picked).
+(function () {
+  document.querySelectorAll('input[data-date-picker]').forEach(function (el) {
+    function open() {
+      if (el.type !== 'date') {
+        var d = new Date(), today = new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+        el.type = 'date'; el.min = today;
+      }
+      try { if (el.showPicker) el.showPicker(); } catch (e) {}
+    }
+    el.addEventListener('pointerdown', open);
+    el.addEventListener('focus', open);
+    el.addEventListener('blur', function () { if (!el.value) el.type = 'text'; });
+  });
+})();
+
 // Contact form: send to FormSubmit in the background, then go straight to our own /thank-you/
 // page (so visitors never see formsubmit.co, and Google Ads can count the thank-you page).
 // If the background send fails for any reason, the form submits the normal way instead.
