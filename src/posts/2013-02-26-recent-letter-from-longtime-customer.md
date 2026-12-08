@@ -4,12 +4,13 @@ date: 2013-02-26T22:27:13
 description: "This is why I love what I do everyday: “One thing Key West has in abundance is flats fishing guides. Here’s why I fish with John: The short of it is:…"
 excerpt: "This is why I love what I do everyday: “One thing Key West has in abundance is flats fishing guides. Here’s why I fish with John: The short of it is: John does whatever he can to make your experience outstanding. First, John finds out what you want to do.…"
 image: /images/reports/2018-01-letter-customer.webp
+image_alt: "Two anglers holding a fish on the boat in front of mangroves"
 categories: ["Bonefish","Fly Fishing","Keys Fishing Reports","Permit Fishing","Tarpon Fishing"]
 permalink: /recent-letter-from-longtime-customer/
 ---
 
 [
-![](/images/reports/2026-01-group-76-1.webp)
+![Graphic table showing which species are biting in winter, spring, summer and fall](/images/reports/2026-01-group-76-1.webp)
 ](https://keysflatsfishing.com/wp-content/uploads/2026/01/Group-76-1.png)
 
 **This is why I love what I do everyday:**

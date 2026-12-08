@@ -19,9 +19,9 @@ sections:
   - type: reviews
     bg: white
     eyebrow: 5 Star Top Rated Fishing Charter
-    heading: Check out what our customers are saying
+    heading: Check Out What Our Customers Are Saying
     divider: false
-    intro: Here’s what people are saying about their experience with ShadowCaster!
+    intro: Here’s what people are saying about their experience with ShadowCaster Charters!
   - type: captains
     bg: blue
     eyebrow: meet the captains
@@ -59,8 +59,8 @@ sections:
     bg_image: /images/mask-group-117.webp
     dark: true
     eyebrow: About Us
-    heading: about Shadow Caster
-    text: We’ve spent more than twenty years fishing these waters and learning how tides, weather, and seasonal changes affect where fish set up each day. That experience shapes how we plan trips and where we spend our time on the water.
+    heading: About ShadowCaster Charters
+    text: We’ve been fishing these waters since 2004, learning how tides, weather, and seasonal changes affect where fish set up each day. That experience shapes how we plan trips and where we spend our time on the water.
     button: { label: About Us, url: /about/#your-captains }
     image: /images/group-61-3-2.webp
     image_alt: Angler and guide holding a permit caught fishing the flats in key west on a fishing charter
@@ -78,7 +78,7 @@ sections:
     style: season
     columns: 2
     eyebrow: seasons
-    heading: Best Times To Fish Key West
+    heading: Best Times to Fish Key West
     intro: "Each part of the year brings its own set of target species:"
     outro: Trips are adjusted to match these patterns and the species most active during your visit.
     items:

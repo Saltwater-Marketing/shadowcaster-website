@@ -4,6 +4,7 @@ date: 2014-11-13T15:00:55
 description: "Our first cold fronts are hitting Key West as I write this report. It is going to get in the 70’s this week, not bad for a cold front. The fishing is…"
 excerpt: "Our first cold fronts are hitting Key West as I write this report. It is going to get in the 70’s this week, not bad for a cold front. The fishing is going to get better and better as our water temps slowly drop. The Big Barracudas are going to start…"
 image: /images/reports/2014-11-winter-fishing-2014.webp
+image_alt: "Angler in a bucket hat holding up a barracuda in front of mangroves"
 categories: ["Bonefish","Fly Fishing","Keys Fishing Reports","Permit Fishing","Tarpon Fishing"]
 permalink: /winter-fishing-2014/
 ---
@@ -15,5 +16,5 @@ The BackCountry basins are going to start filling up with our “fun” fish. Th
 So call Capt John at **305.587.7669** to get in on the action!!!!
 
 [
-![](/images/reports/2018-01-img-1270.webp)
+![Angler in a yellow shirt holding a jack crevalle on the boat](/images/reports/2018-01-img-1270.webp)
 ](https://keysflatsfishing.com/wp-content/uploads/2018/01/img_1270.jpg)

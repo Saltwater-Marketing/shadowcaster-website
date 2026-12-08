@@ -4,6 +4,7 @@ date: 2016-11-30T15:33:37
 description: "Without a doubt one of the best parts about my job is watching kids catch a fish of a lifetime. Seeing the joy and enthusiasm on a young childs face…"
 excerpt: "Without a doubt one of the best parts about my job is watching kids catch a fish of a lifetime. Seeing the joy and enthusiasm on a young childs face when they finally see the fish they have dreamt about catching is what fishing is all about. Here is a pic…"
 image: /images/reports/2018-01-jacks-shark.webp
+image_alt: "Two anglers on the bow holding a large barracuda"
 categories: ["Bonefish","Fly Fishing","Keys Fishing Reports","Permit Fishing","Tarpon Fishing"]
 permalink: /jacks-shark/
 ---

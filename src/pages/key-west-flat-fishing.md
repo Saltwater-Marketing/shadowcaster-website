@@ -1,17 +1,17 @@
 ---
-title: Key west Fishing Charters
+title: Key West Fishing Charters
 seo_title: Key West Flats Fishing | Fishing Charters & Guides
 description: Explore flats fishing in Key West. Fish the shallow water around Key West for tarpon, permit, barracuda, and more with experienced local guides. Book today.
 permalink: /key-west-flat-fishing/
 hero:
-  title: "*Key west* Fishing Charters"
+  title: "*Key West* Fishing Charters"
   image: /images/mask-group-64.webp
 sections:
   - type: split
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: key west
-    heading: most unique shallow water fisheries in Florida
+    heading: One of the Most Unique Shallow Water Fisheries in Florida
     text: |-
       Light-Tackle & Sight-Fishing Across the Shallow Waters of Key West  
       The flats of Key West offer one of the most unique shallow-water fisheries in Florida. These clear, calm waters range from just a few inches to a few feet deep and create an ideal habitat for tarpon, barracuda, sharks, permit, jacks, snappers, and a wide variety of seasonal species.
@@ -49,7 +49,7 @@ sections:
       - { title: Sharks, image: /images/group-35-2.webp, alt: Shark illustration, text: "including lemon, blacktip, bonnethead, and bull sharks in shallow water, many reaching 100 pounds" }
       - { title: Permit, image: /images/group-39.webp, alt: Permit illustration, text: "around wrecks, edges, and specific flats zones" }
       - { title: Jacks, image: /images/group-37-2.webp, alt: Jack illustration, text: pound for pound you won’t find a stronger fish }
-      - { title: snapper species, image: /images/group-36.webp, alt: Snapper illustration, text: and a variety of mixed inshore fish }
+      - { title: Snapper Species, image: /images/group-36.webp, alt: Snapper illustration, text: and a variety of mixed inshore fish }
     button: { label: Fishing Season, url: /fishing-season/ }
   - type: split
     bg: blue

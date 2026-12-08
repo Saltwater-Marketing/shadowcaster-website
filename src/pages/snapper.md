@@ -1,6 +1,6 @@
 ---
 title: Florida Keys Snapper Fishing
-seo_title: Snapper Fishing Key West | ShadowCaster Flats Fishing
+seo_title: Snapper Fishing Key West | ShadowCaster Charters
 description: Catch mangrove snapper and more in the backcountry of Key West. Great action for all skill levels on light tackle. Book a snapper fishing charter today.
 permalink: /snapper/
 hero:
@@ -22,13 +22,13 @@ sections:
   bg: sky
   image_side: left
   eyebrow: Florida Keys
-  heading: Snapper Charters with Shadow Caster
+  heading: Snapper Charters with ShadowCaster Charters
   text: |-
-    Snapper fishing trips with Shadow Caster are run as private inshore and nearshore charters focused on steady action and a relaxed, enjoyable pace. These trips keep anglers engaged without the long waits or unpredictability that come with some other species.
+    Snapper fishing trips with ShadowCaster Charters are run as private inshore and nearshore charters focused on steady action and a relaxed, enjoyable pace. These trips keep anglers engaged without the long waits or unpredictability that come with some other species.
 
     Snapper trips are well suited for families, mixed-experience groups, and anglers who want a hands-on fishing day that stays productive from start to finish.
   image: /images/group-20-6-2.webp
-  image_alt: Snapper fishing charter with ShadowCaster in the Florida Keys
+  image_alt: Snapper fishing charter with ShadowCaster Charters in the Florida Keys
 - type: split
   layout: card
   image_side: left

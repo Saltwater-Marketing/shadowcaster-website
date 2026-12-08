@@ -19,13 +19,13 @@ sections:
   bg: sky
   image_side: left
   eyebrow: Florida Keys
-  heading: Florida Keys Permit Charters with Shadow Caster
+  heading: Florida Keys Permit Charters with ShadowCaster Charters
   text: |-
-    Permit fishing trips with Shadow Caster are run as private inshore charters focused on one of the most technical species in the Keys. These trips are quiet, deliberate, and mentally demanding, often measured by a handful of chances rather than numbers.
+    Permit fishing trips with ShadowCaster Charters are run as private inshore charters focused on one of the most technical species in the Keys. These trips are quiet, deliberate, and mentally demanding, often measured by a handful of chances rather than numbers.
 
     Permit trips are best suited for anglers who understand the challenge and are comfortable knowing that a single opportunity can define the entire day. When it comes together, permit fishing is one of the most rewarding inshore experiences available.
   image: /images/group-20-5-2.webp
-  image_alt: Permit fishing charter with ShadowCaster in the Florida Keys
+  image_alt: Permit fishing charter with ShadowCaster Charters in the Florida Keys
 - type: split
   layout: card
   image_side: left

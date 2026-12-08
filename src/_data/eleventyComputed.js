@@ -1,4 +1,4 @@
-const strip = s => String(s || "").replace(/\*/g, "").replace(/<[^>]+>/g, "").trim();
+const strip = s => String(s || "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*/g, "").replace(/<[^>]+>/g, "").replace(/\s*\n\s*/g, " ").trim();
 
 module.exports = {
   // Preload the hero image so it paints first.
@@ -17,7 +17,7 @@ module.exports = {
         description: data.description, priceRange: "$700–$1200",
         address: { "@type": "PostalAddress", streetAddress: site.street, addressLocality: site.city, addressRegion: site.region, postalCode: site.postal, addressCountry: "US" },
         geo: { "@type": "GeoCoordinates", latitude: 24.5622, longitude: -81.8016 },
-        sameAs: [site.instagram],
+        sameAs: [site.google_business, site.tripadvisor, site.instagram].filter(Boolean),
         aggregateRating: { "@type": "AggregateRating", ratingValue: data.reviews.rating, reviewCount: data.reviews.count },
         founder: { "@type": "Person", name: "Captain John Smouse" }
       });

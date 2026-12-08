@@ -264,6 +264,7 @@ collections:
       - { label: "Title", name: title, widget: string }
       - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ss", date_format: "MMM D, YYYY", time_format: false }
       - { label: "Main photo", name: image, widget: image }
+      - { label: "Main photo description (for people who cannot see the photo)", name: image_alt, widget: string, required: false, hint: "Say what is in the photo, e.g. Angler holding a snook on the boat." }
       - { label: "Short summary (shown on report cards)", name: excerpt, widget: text, required: false }
       - { label: "Google description", name: description, widget: text, required: false, hint: "About 140–155 characters. Leave empty to use the summary." }
       - { label: "Web address", name: permalink, widget: hidden, required: false }
@@ -342,6 +343,8 @@ collections:
           - { label: "Google Maps link", name: map_link, widget: string }
           - { label: "Google Maps embed link", name: map_embed, widget: string }
           - { label: "Instagram", name: instagram, widget: string }
+          - { label: "Google Business Profile link", name: google_business, widget: string, required: false }
+          - { label: "Tripadvisor listing link", name: tripadvisor, widget: string, required: false }
           - { label: "FareHarbor booking link (used by every Book Now button)", name: booking_url, widget: string }
           - { label: "Footer text", name: footer_blurb, widget: text }
           - { label: "Copyright line", name: copyright, widget: string }

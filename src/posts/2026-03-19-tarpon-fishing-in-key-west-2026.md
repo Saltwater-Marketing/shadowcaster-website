@@ -4,6 +4,7 @@ date: 2026-03-19T11:00:51
 description: "This is the time of year we have all been waiting for, Tarpon Season 2026. The weather starts to warm up, cold fronts become a thing of the past, water…"
 excerpt: "This is the time of year we have all been waiting for, Tarpon Season 2026. The weather starts to warm up, cold fronts become a thing of the past, water temps stabilize, and tide charts become our best friends—-That sets the stage for Key West World Class…"
 image: /images/reports/2026-01-mask-group-105.webp
+image_alt: "Hooked tarpon at the surface with its mouth open beside the boat"
 categories: ["Keys Fishing Reports","Keys Flats Fishing","Tarpon Fishing"]
 permalink: /tarpon-fishing-in-key-west-2026/
 ---
@@ -18,24 +19,24 @@ Trips are booking fast—Book right here on the website or give Capt John a call
 
 **[*(305) 587-7669*](tel:3055877669)**
 
-![](/images/reports/2026-01-mask-group-103.webp)
+![Tarpon leaping out of the water in a burst of spray in front of mangroves](/images/reports/2026-01-mask-group-103.webp)
 
-![](/images/reports/2026-01-7f3d3de4-e5fe-4c36-9cb5-a9835e7cb52b-2048x1146-1.webp)
+![Angler leaning over the side of the boat to release a large tarpon in green water](/images/reports/2026-01-7f3d3de4-e5fe-4c36-9cb5-a9835e7cb52b-2048x1146-1.webp)
 
-![](/images/reports/2026-01-group-26-2.webp)
+![Angler reaching over the side of the boat to hold a tarpon by the jaw before release](/images/reports/2026-01-group-26-2.webp)
 
-![](/images/reports/2026-01-group-20-9-2.webp)
+![Large tarpon swimming at the surface beside the boat in clear green water](/images/reports/2026-01-group-20-9-2.webp)
 
-![](/images/reports/2025-06-img-7002.webp)
+![Tarpon leaping out of the water with spray around it](/images/reports/2025-06-img-7002.webp)
 
-![](/images/reports/2026-01-mask-group.webp)
+![Tarpon leaping straight out of the water in front of a mangrove shoreline](/images/reports/2026-01-mask-group.webp)
 
-![](/images/reports/2025-06-img-7176.webp)
+![Tarpon jumping out of the water near the tip of a bent fishing rod](/images/reports/2025-06-img-7176.webp)
 
-![](/images/reports/2024-10-5c8d5fea-8328-46da-a822-f13663a68a93.webp)
+![Guide leaning over the side of the boat to release a tarpon](/images/reports/2024-10-5c8d5fea-8328-46da-a822-f13663a68a93.webp)
 
-![](/images/reports/2024-10-752d294a-3a79-4efa-8e9b-9997aa832348-scaled-1.webp)
+![Two anglers smiling beside a tarpon held at the surface beside the boat](/images/reports/2024-10-752d294a-3a79-4efa-8e9b-9997aa832348-scaled-1.webp)
 
-![](/images/reports/2019-08-fullsizeoutput-2d83.webp)
+![Tarpon jumping in front of an orange sunset over calm water](/images/reports/2019-08-fullsizeoutput-2d83.webp)
 
 ![Anglers taking a photo with a large tarpon caught in key west on a fishing trip](/images/reports/2026-01-mask-group-101.webp)

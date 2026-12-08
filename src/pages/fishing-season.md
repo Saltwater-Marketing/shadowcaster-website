@@ -4,14 +4,14 @@ seo_title: Key West Fishing Seasons | Best Time to Fish Key West
 description: Find out the best time to fish Key West. Seasonal guide to tarpon, permit, snapper, sharks, and more across the flats and backcountry year-round.
 permalink: /fishing-season/
 hero:
-  title: "*Best Times To* Fish In Key West"
+  title: "*Best Times to* Fish in Key West"
   image: /images/mask-group-104.webp
 sections:
   - type: split
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: Key West Backcountry
-    heading: A year-round guide to the Backcountry and Flats fishery
+    heading: A Year-Round Guide to the Backcountry and Flats Fishery
     text: |-
       The Key West Backcountry and flats support a wide range of species throughout the year, and each season brings its own set of conditions, opportunities, and techniques. Water temperature, wind patterns, bait movement, and tidal cycles change from month to month, shaping where fish hold and how we target them.
 

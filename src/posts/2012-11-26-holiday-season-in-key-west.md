@@ -4,12 +4,13 @@ date: 2012-11-26T22:40:13
 description: "I hope everyone had a Wonderful Thanksgiving!! Over the holiday Key West was hit with some heavy winds. We were having sustained winds of 20+ MPH. But…"
 excerpt: "I hope everyone had a Wonderful Thanksgiving!! Over the holiday Key West was hit with some heavy winds. We were having sustained winds of 20+ MPH. But that hasn’t slowed us down here at ShadowCaster Charters, yet another great thing about fishing the back…"
 image: /images/reports/2018-01-holiday-key-west.webp
+image_alt: "Angler in a backwards cap holding a sea trout on the boat"
 categories: ["Bonefish","Keys Fishing Reports","Permit Fishing","Tarpon Fishing"]
 permalink: /holiday-season-in-key-west/
 ---
 
 [
-![](/images/reports/2026-01-group-77-1.webp)
+![Aerial view of mangrove islands and winding shallow channels, with a Backcountry label graphic](/images/reports/2026-01-group-77-1.webp)
 ](https://keysflatsfishing.com/wp-content/uploads/2026/01/Group-77-1.png)
 
 I hope everyone had a Wonderful Thanksgiving!! Over the holiday Key West was hit with some heavy winds. We were having sustained winds of 20+ MPH. But that hasn’t slowed us down here at ShadowCaster Charters, yet another great thing about fishing the back country waters of Key West. There are always places to hid and get out of the wind and on the Fish.  

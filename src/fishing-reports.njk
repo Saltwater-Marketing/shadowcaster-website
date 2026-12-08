@@ -1,8 +1,8 @@
 ---
 layout: page.njk
 title: Fishing *Reports*
-seo_title: Key West Fishing Reports | Key West Flats Fishing
-description: Current Key West fishing reports from ShadowCaster — what's biting, changing weather patterns and what to expect on the flats and in the Backcountry.
+seo_title: "Key West Fishing Reports: What's Biting Now"
+description: "Recent Key West fishing reports from ShadowCaster Charters captains: what's biting on the flats and in the backcountry, with catch photos and conditions."
 pagination:
   data: collections.posts
   size: 9
@@ -18,7 +18,7 @@ hero:
   <div class="post-grid">
   {%- for p in plist %}
     <article class="post-card">
-      <div class="post-card__img"><a href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.data.image }}" alt="{{ p.data.title }}"></a></div>
+      <div class="post-card__img"><a href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.data.image }}" alt="{{ p.data.image_alt or p.data.title }}"></a></div>
       <div class="post-card__body"><h3><a href="{{ p.url }}">{{ p.data.title }}</a></h3><p>{{ p.data.excerpt | excerpt(150) }}</p>
       <a class="btn btn--sm" href="{{ p.url }}"><span>Read More<span class="sr-only"> about {{ p.data.title }}</span></span>{{ arrow() | safe }}</a></div>
     </article>
@@ -30,5 +30,5 @@ hero:
   </nav>
   {%- endif %}
 </div></section>
-{%- set s = { type: 'text', bg: 'sky', eyebrow: 'get started', heading: 'Plan Your Trip With ShadowCaster', divider: false, text: 'Whether you want steady mixed-species action, a calm day exploring the Backcountry, or a chance at tarpon during the migration, our captains will guide you through the best opportunities the season offers.', button: { label: 'Book a Key West Flats Fishing Charter' } } %}
+{%- set s = { type: 'text', bg: 'sky', eyebrow: 'get started', heading: 'Plan Your Trip With ShadowCaster Charters', divider: false, text: 'Whether you want steady mixed-species action, a calm day exploring the Backcountry, or a chance at tarpon during the migration, our captains will guide you through the best opportunities the season offers.', button: { label: 'Book a Key West Flats Fishing Charter' } } %}
 {% include "section.njk" %}

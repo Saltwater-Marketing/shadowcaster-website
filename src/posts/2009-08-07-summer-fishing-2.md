@@ -1,9 +1,10 @@
 ---
-title: "Summer Fishing"
+title: "Tarpon, Permit and Bonefish: A Summer Grand Slam, August 2009"
 date: 2009-08-07T15:19:27
 description: "Get out on the water to cool off….Summer in Key West can be down right HOT!! A great way to beat that heat is getting out for some fishing in the…"
 excerpt: "Get out on the water to cool off….Summer in Key West can be down right HOT!! A great way to beat that heat is getting out for some fishing in the backcountry. There is usually a breeze out on the water that is not felt on the island. Another great thing…"
 image: /images/reports/2009-08-summer-fishing-2.webp
+image_alt: "Angler in a wide-brim hat holding a large permit on the boat at dusk"
 categories: ["Keys Fishing Reports"]
 permalink: /summer-fishing-2/
 ---

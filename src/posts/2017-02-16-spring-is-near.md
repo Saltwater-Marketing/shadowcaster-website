@@ -4,6 +4,7 @@ date: 2017-02-16T14:46:50
 description: "The Fishing and the Weather have been great. We are all waiting on the Annual Migration of Tarpon to begin. Won’t be long now, Tarpon show up with the…"
 excerpt: "The Fishing and the Weather have been great. We are all waiting on the Annual Migration of Tarpon to begin. Won’t be long now, Tarpon show up with the warm waters of Spring and Summer. In my opinion, they are the most sought after fish in the Florida Keys.…"
 image: /images/reports/2017-02-spring-near.webp
+image_alt: "Smiling angler holding a permit on the boat on a sunny day in Key West"
 categories: ["Bonefish","Fly Fishing","Keys Fishing Reports","Permit Fishing","Tarpon Fishing"]
 permalink: /spring-is-near/
 ---

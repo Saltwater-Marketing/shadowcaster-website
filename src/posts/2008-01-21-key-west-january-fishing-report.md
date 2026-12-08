@@ -4,6 +4,7 @@ date: 2008-01-21T00:30:53
 description: "Down here in the winter sometimes these cold fronts are a good thing for the fishing. The weather before the front is usually warm and sunny and that…"
 excerpt: "Down here in the winter sometimes these cold fronts are a good thing for the fishing. The weather before the front is usually warm and sunny and that can really turn the fishing on. When that water temperature has a chance to stabilize the permit start to…"
 image: /images/reports/2018-02-no-pics-needed.webp
+image_alt: "ShadowCaster Charters logo with a tarpon illustration over turquoise water"
 categories: ["Keys Fishing Reports"]
 permalink: /key-west-january-fishing-report/
 ---

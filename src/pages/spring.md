@@ -4,7 +4,7 @@ seo_title: Spring Fishing in Key West | Tarpon Season & More
 description: Spring fishing in Key West brings the tarpon migration, active barracuda, and sharks on the flats. Book a spring charter with ShadowCaster Charters.
 permalink: /spring/
 hero:
-  title: "*Spring fishing* in key west"
+  title: "*Spring Fishing* in Key West"
   image: /images/img-3492-copy.webp
   eyebrow: March, April, May, Early June
 sections:
@@ -12,7 +12,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: sPRING
-    heading: Spring fishing in key west
+    heading: Spring Fishing in Key West
     text: |-
       Spring is one of the most reliable and productive times to fish the Backcountry and Flats around Key West. As the winds shift to steady easterly and southeasterly patterns, the water begins to warm and stabilize. These conditions bring in our migratory species, increase activity on the shallow flats, and create the type of fishing that has made Key West famous.
 
@@ -126,12 +126,12 @@ sections:
 
       **Number of Anglers:** 1–4 Anglers
 
-      **Included:** Rods, Reels, Tackle, Bait, Ice, And A Fully-Rigged Flats Vessel
+      **Included:** Rods, reels, tackle, bait, ice and a fully rigged flats boat
 
       **Your catch is cleaned and ready to eat**
     button: { label: Book Now }
   - type: split
-    heading: Items To Bring
+    heading: Items to Bring
     checks:
       - text: Sunscreen
       - text: Sunglasses

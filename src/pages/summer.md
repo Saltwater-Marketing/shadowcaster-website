@@ -4,7 +4,7 @@ seo_title: Summer Fishing in Key West | Permit, Tarpon & Flats
 description: Summer opens access to remote Key West flats for permit, resident tarpon, barracuda, and snapper. Light winds and calm water. Book a summer charter today.
 permalink: /summer/
 hero:
-  title: "*Summer fishing* in key west"
+  title: "*Summer Fishing* in Key West"
   image: /images/mask-group-39-8.webp
   eyebrow: June, July, August
 sections:
@@ -12,7 +12,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: summer
-    heading: Summer fishing in key west
+    heading: Summer Fishing in Key West
     text: |-
       Summer is one of the calmest and most enjoyable times to fish the Backcountry and Flats around Key West. Light winds, warm water, and clear visibility create ideal conditions for exploring areas that are often out of reach in other seasons. Boat traffic thins out by mid-July, giving anglers the opportunity to fish productive zones with very little pressure.
 

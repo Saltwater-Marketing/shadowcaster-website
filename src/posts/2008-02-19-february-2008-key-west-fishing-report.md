@@ -4,6 +4,7 @@ date: 2008-02-19T00:25:02
 description: "What a beautiful month we have been having. The weather has been outstanding, with the average high hovering around 80 degrees. The fishing has been…"
 excerpt: "What a beautiful month we have been having. The weather has been outstanding, with the average high hovering around 80 degrees. The fishing has been great as well. Tarpon have been making a strong showing in some of their usual spots around Key West. We…"
 image: /images/reports/2018-02-no-pics-needed.webp
+image_alt: "ShadowCaster Charters logo with a tarpon illustration over turquoise water"
 categories: ["Keys Fishing Reports"]
 permalink: /february-2008-key-west-fishing-report/
 ---

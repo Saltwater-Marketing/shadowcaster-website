@@ -1,17 +1,17 @@
 ---
-title: Contact shadowcaster
+title: Contact ShadowCaster Charters
 seo_title: Contact ShadowCaster Charters | Key West Fishing Guide
 description: Contact ShadowCaster Charters to book your Key West flats fishing trip. Call (305) 587-7669 or send a message. Launching from A&B Marina, Key West.
 permalink: /contact/
 hero:
-  title: "*Contact* shadowcaster"
+  title: "*Contact* ShadowCaster Charters"
   image: /images/image-92-9.webp
 sections:
   - type: text
     bg: photo
     bg_image: /images/group-2-4.webp
     eyebrow: contact
-    heading: We’re here to help you plan your Key West Backcountry Trip
+    heading: We’re Here to Help You Plan Your Key West Backcountry Trip
     text: We’re here to help you plan your Key West Backcountry and flats fishing trip. Whether you’re checking availability, asking about seasonal fishing, or ready to book, send us a message and we’ll get back to you shortly.
   - type: contact
     bg: photo
@@ -49,7 +49,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-2.webp
     eyebrow: get started
-    heading: Plan Your Trip With Shadow Caster
+    heading: Plan Your Trip With ShadowCaster Charters
     text: Whether you want steady mixed-species action, a calm day exploring the Backcountry, or a chance at tarpon during the migration, our captains will guide you through the best opportunities the season offers.
-    button: { label: Book a Key West Flats Fishing Charter, url: /key-west-flat-fishing/ }
+    button: { label: Book a Key West Flats Fishing Charter }
 ---

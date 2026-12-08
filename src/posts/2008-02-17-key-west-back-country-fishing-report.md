@@ -4,6 +4,7 @@ date: 2008-02-17T00:28:25
 description: "Another cold front is coming through here in Key West. What that really means down here is higher winds, as it rarely gets below 70 degrees during the…"
 excerpt: "Another cold front is coming through here in Key West. What that really means down here is higher winds, as it rarely gets below 70 degrees during the day. I sure am gald I have the 17’ Maverick Master Angler during these times. This boat just cuts right…"
 image: /images/reports/2018-02-no-pics-needed.webp
+image_alt: "ShadowCaster Charters logo with a tarpon illustration over turquoise water"
 categories: ["Keys Fishing Reports"]
 permalink: /key-west-back-country-fishing-report/
 ---

@@ -4,6 +4,7 @@ date: 2010-10-15T20:27:38
 description: "Richard and Stephanie came back for their 3rd year in a row to fish with me on the ShadowCaster. They had a great 1/2 day morning fishing, each…"
 excerpt: "Richard and Stephanie came back for their 3rd year in a row to fish with me on the ShadowCaster. They had a great 1/2 day morning fishing, each catching a Tarpon (hers was bigger) a few Jacks and a nice Cuda. The Barracudas are starting to show up in the…"
 image: /images/reports/2018-02-wales.webp
+image_alt: "Two anglers smiling with a tarpon on the boat at dusk"
 categories: ["Keys Fishing Reports"]
 permalink: /back-from-wales/
 ---
