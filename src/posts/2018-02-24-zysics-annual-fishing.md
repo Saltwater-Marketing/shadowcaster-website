@@ -15,4 +15,3 @@ Give Capt John a call @ **305.587.7669** to get out Fishing
 
   
 
--   [](https://www.tripadvisor.com/Attraction_Review-g34345-d1897547-Reviews-ShadowCaster_Flats_Fishing-Key_West_Florida_Keys_Florida.html)
