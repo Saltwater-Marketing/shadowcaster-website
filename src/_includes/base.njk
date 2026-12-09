@@ -26,18 +26,28 @@
 {%- if preload_image %}<link rel="preload" as="image" href="{{ preload_image }}" fetchpriority="high">{% endif %}
 <link rel="stylesheet" href="/assets/css/site.css?v={{ build.version }}">
 {#- Tracking only loads on the live domain, so local tests and Netlify previews never count as visits. #}
+{%- if site.tracking.gtm %}
+<!-- Google Tag Manager (delayed load, SWM standard): first scroll, tap, click or key press, or 4 seconds after load -->
 <script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-if (/(^|\.)keysflatsfishing\.com$/.test(location.hostname)) addEventListener('load', function () { setTimeout(function () {
-  {%- if site.tracking.gtm %}
-  (function(w,d,s,l,i){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','{{ site.tracking.gtm }}');
-  {%- endif %}
-  {%- if site.tracking.google_tag %}
-  (function(d){var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtag/js?id={{ site.tracking.google_tag }}';d.head.appendChild(j);})(document);
-  gtag('js',new Date());gtag('config','{{ site.tracking.google_tag }}');
-  {%- endif %}
-}, 50); });
+window.dataLayer = window.dataLayer || [];
+(function (w, d, id) {
+  if (!/(^|\.)keysflatsfishing\.com$/.test(location.hostname)) return;
+  var done = false, events = ["scroll", "pointerdown", "touchstart", "keydown", "mousemove"];
+  function loadGTM() {
+    if (done) return; done = true;
+    events.forEach(function (e) { w.removeEventListener(e, loadGTM, { passive: true }); });
+    w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+    var j = d.createElement("script"); j.async = true;
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + id;
+    d.head.appendChild(j);
+  }
+  events.forEach(function (e) { w.addEventListener(e, loadGTM, { once: true, passive: true }); });
+  if (d.readyState === "complete") setTimeout(loadGTM, 4000);
+  else w.addEventListener("load", function () { setTimeout(loadGTM, 4000); });
+})(window, document, "{{ site.tracking.gtm }}");
 </script>
+<!-- End Google Tag Manager -->
+{%- endif %}
 {%- if schema %}<script type="application/ld+json">{{ schema | dump | safe }}</script>{% endif %}
 {%- block head %}{% endblock %}
 </head>
