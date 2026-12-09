@@ -98,8 +98,8 @@ sections:
     bg_image: /images/mask-group-4.webp
     eyebrow: RATES
     heading: Trip Options & Rates
-    image: /images/group-20-1-1.webp
-    image_alt: Captain and young angler holding a fish on a Key West flats charter
+    image: /images/group-20-1.webp
+    image_alt: Two anglers on the boat holding a jack on a Key West fishing charter
   - type: note
     bg: photo
     bg_image: /images/mask-group-4.webp

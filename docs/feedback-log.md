@@ -89,3 +89,14 @@ Brief from the SWM team. Ground rules given: new branch and deploy preview, no m
 - The account owner asked for this directly, so it merges to `main` without Andre's preview review (overrides the normal rule for this release only). Andre's open items above still stand.
 - FAQ answers on the live site are back to the originals. Kept: "Asked Questions" heading, ShadowCaster Charters spelling, new page title, and the booking button now goes to FareHarbor. The full new FAQ (7 added, 2 rewritten, FAQPage schema checked) is saved on branch `stage-1-faq` for Capt. John's approval; the evening tarpon answer still needs its price and how to book.
 - /winter-fishing-2/ is now "Light Tackle Winter Fishing, December 2022"; /3584-2/ is now "Fall Fishing Before the First Cold Front, October 2020". No placeholder text is published. `missed rule`: placeholders must never reach a live page; release check is now `grep -r PLACEHOLDER src` returning nothing.
+
+## 2026-12-09: Stage 1 wrap-up
+
+- **"Home description: replace '20+ years on the water' with 'since 2004'... Andre approves this one change. Leave the home title as is."** Home meta description now reads "...Tarpon, permit, sharks, and more. On the water since 2004. Book your trip today". "On the" kept so the sentence still reads. Title untouched.
+- **"Swap each one for an existing site photo with no text that fits the spot. Don't create new graphics."** Four images, not three, carry the "20+ Years Local Experience" badge (group-20-1-1 was missed in the Stage 1 list, `missed rule`). Swaps, all to existing clean framed photos:
+  - `group-61-3-2.webp` (home About section, site default/social image, cover of 6 reports: reopening-of-key-west, change-in-the-weather-2, 3584-2, new-year-2020, august-2020, summer-2021) → `group-45-1.webp` (two anglers with a tarpon on the flats). Alt text updated.
+  - `group-20-1-1.webp` (Key West Flats Fishing, rates section) → `group-20-1.webp` (two anglers with a jack). Old alt described the wrong photo; fixed.
+  - `reports/2026-01-group-20.webp` (in-body photo, /labor-day-weekend/, a permit report) → `mask-group-66.webp` (angler wading the flats with a fish on).
+  - `reports/2026-01-group-20-3.webp` (in-body photo, /summer-2013/, a tarpon report) → `group-45-1.webp`.
+  - The badge files stay in the repo because old WordPress image addresses forward to them; no page shows them.
+- **TripAdvisor:** the listing page returns 403 to automated reads, so name and A&B Marina could not be seen. The old site's own TripAdvisor links use this listing with TripAdvisor's name slug "ShadowCaster_Flats_Fishing-Key_West", so it stays in sameAs, switched to that full address. Still to confirm by hand in a browser (open for Danny/Andre).

@@ -1,7 +1,7 @@
 ---
 title: Key West Inshore and Flats Fishing Charters
 seo_title: Key West Fishing Charters | Key West Flats Fishing
-description: Fish the flats and backcountry of Key West with experienced local guides. Tarpon, permit, sharks, and more. 20+ years on the water. Book your trip today
+description: Fish the flats and backcountry of Key West with experienced local guides. Tarpon, permit, sharks, and more. On the water since 2004. Book your trip today
 permalink: /
 hero:
   title: Key West Inshore and *Flats Fishing Charters*
@@ -62,8 +62,8 @@ sections:
     heading: About ShadowCaster Charters
     text: We’ve been fishing these waters since 2004, learning how tides, weather, and seasonal changes affect where fish set up each day. That experience shapes how we plan trips and where we spend our time on the water.
     button: { label: About Us, url: /about/#your-captains }
-    image: /images/group-61-3-2.webp
-    image_alt: Angler and guide holding a permit caught fishing the flats in key west on a fishing charter
+    image: /images/group-45-1.webp
+    image_alt: Two anglers kneeling in shallow water on the flats with a tarpon on a Key West fishing charter
   - type: split
     layout: card
     image_side: left
