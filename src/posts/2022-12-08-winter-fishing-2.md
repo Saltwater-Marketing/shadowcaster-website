@@ -1,5 +1,5 @@
 ---
-title: "[PLACEHOLDER: species] on Light Tackle: Winter Fishing, December 2022"
+title: "Light Tackle Winter Fishing, December 2022"
 date: 2022-12-08T15:40:08
 description: "We’ve Been having some amazing weather this winter and the fishing has been great too. All the boats have been catching some quality fish on light…"
 excerpt: "We’ve Been having some amazing weather this winter and the fishing has been great too. All the boats have been catching some quality fish on light tackle. Give us a call, 305.587.7669, to get in the schedule and experience some awesome Key West Fishing.…"

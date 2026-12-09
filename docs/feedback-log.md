@@ -42,9 +42,9 @@ Brief from the SWM team. Ground rules given: new branch and deploy preview, no m
 | /summer-fishing-2/ | Summer Fishing | Tarpon, Permit and Bonefish: A Summer Grand Slam, August 2009 |
 | /summer-fishing/ | Summer Fishing | Permit and Blacktip Sharks: Summer Fishing, July 2010 |
 | /winter-fishing/ | Winter Fishing | Barracuda and Sea Trout: Winter Arrives, November 2009 |
-| /winter-fishing-2/ | Winter Fishing | [PLACEHOLDER: species] on Light Tackle: Winter Fishing, December 2022 |
+| /winter-fishing-2/ | Winter Fishing | Light Tackle Winter Fishing, December 2022 (was a placeholder, see 2026-12-09) |
 | /1839-2/ | Fishing Report | Jacks, Barracuda and Permit on the Winter Flats, November 2011 |
-| /3584-2/ | Fishing Report | [PLACEHOLDER: species] Before the First Cold Front, October 2020 |
+| /3584-2/ | Fishing Report | Fall Fishing Before the First Cold Front, October 2020 (was a placeholder, see 2026-12-09) |
 | /winter-time-fishing/ | Winter Time Fishing | Jacks, Sea Trout and Redfish After the First Cold Front, October 2012 |
 | /winter-time-fishing-2/ | Winter Time Fishing | Trout, Jacks, Snapper and Barracuda: First Cold Front, December 2024 |
 | /change-in-the-weather/ | Change in the Weather | Barracuda on the Flats as the Weather Cools, October 2016 |
@@ -82,3 +82,10 @@ Brief from the SWM team. Ground rules given: new branch and deploy preview, no m
 - Google Business Profile is named "ShadowCaster Flats Fishing" and FareHarbor's company name is "Shadow Caster Charters"; both differ from "ShadowCaster Charters". Changing them happens outside the repo (a GBP name change can trigger re-verification).
 - The site says a weather cancellation gets a 100% refund; FareHarbor's policy says "a full refund or credit". Confirm which one is right.
 - keywestfishingtrips.com: set the registrar forward to https://keysflatsfishing.com, permanent (301), with path forwarding on.
+
+## 2026-12-09: Stage 1 goes live, FAQ held back
+
+- **"make it live"**, then chose: "Publish everything except the new FAQ answers, which wait for Capt. John's approval. The two report titles get neutral wording with no placeholder (e.g. 'Light Tackle Winter Fishing, December 2022'). No placeholders go live."
+- The account owner asked for this directly, so it merges to `main` without Andre's preview review (overrides the normal rule for this release only). Andre's open items above still stand.
+- FAQ answers on the live site are back to the originals. Kept: "Asked Questions" heading, ShadowCaster Charters spelling, new page title, and the booking button now goes to FareHarbor. The full new FAQ (7 added, 2 rewritten, FAQPage schema checked) is saved on branch `stage-1-faq` for Capt. John's approval; the evening tarpon answer still needs its price and how to book.
+- /winter-fishing-2/ is now "Light Tackle Winter Fishing, December 2022"; /3584-2/ is now "Fall Fishing Before the First Cold Front, October 2020". No placeholder text is published. `missed rule`: placeholders must never reach a live page; release check is now `grep -r PLACEHOLDER src` returning nothing.
