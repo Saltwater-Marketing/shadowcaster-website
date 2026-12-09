@@ -4,7 +4,7 @@ seo_title: Winter Fishing in Key West | Jacks, Trout & Snapper
 description: Winter fishing in Key West stays productive while the rest of the country freezes. Target jacks, sea trout, snapper, and mackerel in protected bays.
 permalink: /winter/
 hero:
-  title: "*Winter fishing* in key west"
+  title: "*Winter Fishing* in Key West"
   image: /images/mask-group-60.webp
   eyebrow: December, January, February
 sections:
@@ -12,7 +12,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: winter
-    heading: winter fishing in key west
+    heading: Winter Fishing in Key West
     text: |-
       Winter in Key West brings some of the most unique and constantly shifting conditions of the entire year. While the rest of the country is dealing with freezing temperatures, the Keys experience mild cold fronts, lower humidity, and clean bluebird skies. These changes influence how fish move through the Backcountry and flats, and each trip is planned around wind direction, tide stages, and how quickly water temperatures adjust.
 
@@ -138,7 +138,7 @@ sections:
       **Catch Cleaning:** Included
     button: { label: Book Now }
   - type: split
-    heading: Items To Bring
+    heading: Items to Bring
     checks:
       - text: Layered clothing (mornings can be cool)
       - text: Sunglasses

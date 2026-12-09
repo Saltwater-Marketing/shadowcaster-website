@@ -4,6 +4,7 @@ date: 2011-02-15T20:03:47
 description: "Over this last weekend we had a pretty strong cold front make its way through the Florida Keys. The wind was howling and the temperatures dropped to…"
 excerpt: "Over this last weekend we had a pretty strong cold front make its way through the Florida Keys. The wind was howling and the temperatures dropped to the sixties. But I am happy to report that we are back to the upper 70’s and the next cold front isn’t…"
 image: /images/reports/2018-02-still-warm.webp
+image_alt: "Angler in a sun hood leaning over the side of the boat to release a large tarpon"
 categories: ["Keys Fishing Reports","Tarpon Fishing"]
 permalink: /still-warmer-in-key-west/
 ---

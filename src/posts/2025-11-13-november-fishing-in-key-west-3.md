@@ -1,9 +1,10 @@
 ---
-title: "November Fishing in Key West"
+title: "Cobia, Jacks and Resident Tarpon After the Cold Front, November 2025"
 date: 2025-11-13T17:05:32
 description: "Early this week, here in Key West we experienced our first real cold front. The wind blew 20+ MPH and the temps dropped into the 60’s. That is now…"
 excerpt: "Early this week, here in Key West we experienced our first real cold front. The wind blew 20+ MPH and the temps dropped into the 60’s. That is now behind us and left us with perfect Winter time Key West fishing conditions. As the water temps drop it is…"
 image: /images/reports/2025-11-img-2592-scaled-1.webp
+image_alt: "Angler fighting a shark that is visible in the water beside the boat"
 categories: []
 permalink: /november-fishing-in-key-west-3/
 ---

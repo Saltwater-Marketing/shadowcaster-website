@@ -4,12 +4,13 @@ date: 2011-03-03T18:54:09
 description: "The last half of February was a flats fisherman’s dream. We had warm water, light wind and clear skies for two weeks. After last February’s brutal cold…"
 excerpt: "The last half of February was a flats fisherman’s dream. We had warm water, light wind and clear skies for two weeks. After last February’s brutal cold fronts it was much needed. The weather brought all the fish to Key West that we love catching. I have…"
 image: /images/reports/2011-03-spring-look-great.webp
+image_alt: "Young angler and guide holding a barracuda on the boat over clear shallow flats"
 categories: ["Keys Fishing Reports","Tarpon Fishing"]
 permalink: /spring-is-looking-great/
 ---
 
 [
-![](/images/reports/2018-02-erik-and-john.webp)
+![Two anglers on the bow holding a barracuda over clear shallow flats](/images/reports/2018-02-erik-and-john.webp)
 ](https://keysflatsfishing.com/wp-content/uploads/2018/02/erik-and-john.webp)
 
 The last half of February was a flats fisherman’s dream. We had warm water, light wind and clear skies for two weeks. After last February’s brutal cold fronts it was much needed. The weather brought all the fish to Key West that we love catching. I have been landing Tarpon every morning, often getting multiples. The fish are here and if we can keep this warm weather pattern it is going to be a great Springtime Tarpon bite.  

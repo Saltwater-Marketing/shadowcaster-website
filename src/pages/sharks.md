@@ -22,13 +22,13 @@ sections:
   bg: sky
   image_side: left
   eyebrow: Florida Keys
-  heading: Shark Charters with Shadow Caster
+  heading: Shark Charters with ShadowCaster Charters
   text: |-
-    Shark fishing trips with Shadow Caster are run as private inshore and nearshore charters focused on physically demanding fights and controlled, responsible handling. These trips are direct and straightforward, with long, powerful battles once a fish comes tight.
+    Shark fishing trips with ShadowCaster Charters are run as private inshore and nearshore charters focused on physically demanding fights and controlled, responsible handling. These trips are direct and straightforward, with long, powerful battles once a fish comes tight.
 
     Shark trips are best suited for anglers who want a challenge and are comfortable with sustained pressure and effort throughout the fight. These are trips where one fish can easily become the highlight of the day.
   image: /images/group-60-8-2.webp
-  image_alt: Shark fishing charter with ShadowCaster in the Florida Keys
+  image_alt: Shark fishing charter with ShadowCaster Charters in the Florida Keys
 - type: split
   layout: card
   image_side: left

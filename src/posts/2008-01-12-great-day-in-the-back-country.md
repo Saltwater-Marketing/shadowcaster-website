@@ -4,6 +4,7 @@ date: 2008-01-12T00:37:18
 description: "A gorgeous day to be in the Florida Keys Backcountry, 78 degrees and sunny, Yep it is January here. Jimi Watson, from Virginia, was onboard today. With…"
 excerpt: "A gorgeous day to be in the Florida Keys Backcountry, 78 degrees and sunny, Yep it is January here. Jimi Watson, from Virginia, was onboard today. With a light southeast breeze I just knew it was going to be a beautiful day. Our main objective today was to…"
 image: /images/reports/2018-02-no-pics-needed.webp
+image_alt: "ShadowCaster Charters logo with a tarpon illustration over turquoise water"
 categories: ["Keys Fishing Reports"]
 permalink: /great-day-in-the-back-country/
 ---

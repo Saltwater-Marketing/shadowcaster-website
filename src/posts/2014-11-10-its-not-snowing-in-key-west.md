@@ -4,6 +4,7 @@ date: 2014-11-10T16:47:02
 description: "While its getting Cold up north, Key West is maintaining mid 70’s weather. That is actually a cool down for us in the Conch Republic and with those…"
 excerpt: "While its getting Cold up north, Key West is maintaining mid 70’s weather. That is actually a cool down for us in the Conch Republic and with those cool temps comes a new batch of fish to target. This is the time of year that people love. Fishing in the…"
 image: /images/reports/2014-11-not-snowing.webp
+image_alt: "Smiling angler leaning over the side as a shark swims beside the boat"
 categories: ["Bonefish","Fly Fishing","Keys Flats Fishing","Permit Fishing","Tarpon Fishing"]
 permalink: /its-not-snowing-in-key-west/
 ---

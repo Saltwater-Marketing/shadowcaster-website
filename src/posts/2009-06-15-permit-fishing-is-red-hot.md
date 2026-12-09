@@ -4,6 +4,7 @@ date: 2009-06-15T22:23:52
 description: "June is such a great time to fish in Key West. This is the month that really kicks off the summer fishing. The winds are calm and the water temps are…"
 excerpt: "June is such a great time to fish in Key West. This is the month that really kicks off the summer fishing. The winds are calm and the water temps are consistent. The Tarpon are everywhere. The Key West Harbor is holding Tarpon in Huge numbers.Permit and…"
 image: /images/reports/2018-02-permit-fishing-hot.webp
+image_alt: "Two anglers holding up a permit on a flats boat over clear green water"
 categories: ["Keys Fishing Reports"]
 permalink: /permit-fishing-is-red-hot/
 ---

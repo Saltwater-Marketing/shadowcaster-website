@@ -1,10 +1,10 @@
 ---
-title: About ShadowCaster
-seo_title: About ShadowCaster Charters | Key West Fishing Guides
-description: Meet the captains behind ShadowCaster Charters. Three experienced Key West fishing guides with 20+ years on the flats and backcountry. Learn more about us.
+title: About ShadowCaster Charters
+seo_title: Key West Fishing Guides | About ShadowCaster Charters
+description: "Meet the Key West fishing guides of ShadowCaster Charters. Flats and backcountry fishing in the Florida Keys since 2004, for anglers of all skill levels."
 permalink: /about/
 hero:
-  title: "*About* shadowCaster"
+  title: "*About* ShadowCaster Charters"
   image: /images/bd6e623f-46b4-42d6-8164-74aa7efa2144.webp
 sections:
   - type: split
@@ -13,11 +13,11 @@ sections:
     eyebrow: about
     heading: Key West Backcountry & Flats Fishing Charters
     text: |-
-      ShadowCaster is a locally rooted guide service specializing in shallow-water fishing throughout the Backcountry and flats of Key West. For more than two decades, our captains have committed themselves to studying the tides, wind patterns, seasonal migrations, and unique environments that make this fishery one of the most dynamic in the world.
+      ShadowCaster Charters is a locally rooted guide service specializing in shallow-water fishing throughout the Backcountry and flats of Key West. Since 2004, our captains have committed themselves to studying the tides, wind patterns, seasonal migrations, and unique environments that make this fishery one of the most dynamic in the world.
 
       We offer hands-on, light-tackle trips designed for anglers of all experience levels. Every outing is shaped by the conditions of the day and supported by a deep understanding of how fish move through these waters.
     image: /images/group-54-4.webp
-    image_alt: ShadowCaster captains with anglers and fish caught on Key West flats fishing charters
+    image_alt: ShadowCaster Charters captains with anglers and fish caught on Key West flats fishing charters
   - type: split
     layout: card
     bg: photo
@@ -72,7 +72,7 @@ sections:
   - type: text
     bg: topo
     eyebrow: get started
-    heading: Plan Your Trip With ShadowCaster
-    text: ShadowCaster offers year-round guided fishing trips throughout the Backcountry and flats of Key West. Our captains tailor each trip to current conditions and seasonal patterns to give you the best experience possible on the water.
+    heading: Plan Your Trip With ShadowCaster Charters
+    text: ShadowCaster Charters offers year-round guided fishing trips throughout the Backcountry and flats of Key West. Our captains tailor each trip to current conditions and seasonal patterns to give you the best experience possible on the water.
     button: { label: Book a Key West Flats Fishing Charter }
 ---

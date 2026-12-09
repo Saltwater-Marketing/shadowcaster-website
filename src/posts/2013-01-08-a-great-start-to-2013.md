@@ -4,12 +4,13 @@ date: 2013-01-08T22:40:12
 description: "Happy New Year. We are off to a great start to 2013. The weather has been fantastic and the fishing is right on track for our winter action style…"
 excerpt: "Happy New Year. We are off to a great start to 2013. The weather has been fantastic and the fishing is right on track for our winter action style fishing. There have been huge schools of Jacks crashing bait all along the edges of the flats. We have been…"
 image: /images/reports/2018-01-great-start-2013.webp
+image_alt: "Angler holding a jack crevalle on the boat with mangroves behind"
 categories: ["Keys Fishing Reports"]
 permalink: /a-great-start-to-2013/
 ---
 
 [
-![](/images/reports/2026-01-group-79.webp)
+![Aerial view of a shallow shipwreck in turquoise water beside a small boat, with a Shallow Wrecks label](/images/reports/2026-01-group-79.webp)
 ](https://keysflatsfishing.com/wp-content/uploads/2026/01/Group-79.png)
 
   

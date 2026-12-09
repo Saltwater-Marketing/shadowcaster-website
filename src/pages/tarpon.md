@@ -28,7 +28,7 @@ sections:
 
     This is the kind of fishing where a single fish can make the day. The challenge, the anticipation, and the unpredictability are all part of what draws anglers to tarpon fishing in the Keys.
   image: /images/group-20-9-2.webp
-  image_alt: Tarpon fishing charter with ShadowCaster in the Florida Keys
+  image_alt: Tarpon fishing charter with ShadowCaster Charters in the Florida Keys
 - type: split
   layout: card
   image_side: left

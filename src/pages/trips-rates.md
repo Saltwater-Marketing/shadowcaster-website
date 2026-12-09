@@ -1,7 +1,7 @@
 ---
-title: "*Fishing Charters* In Key West"
-seo_title: Key West Fishing Charter Rates | Half, 3/4, & Full Day Trips
-description: Key West flats fishing charter rates from $700. Half day, 3/4 day, and full day trips for 1-4 anglers. Rods, tackle, bait, and license included. Book now.
+title: "*Fishing Charters* in Key West"
+seo_title: "Key West Fishing Charter Rates: 4, 6 and 8 Hour Trips"
+description: "Key West fishing charter prices: 4 hours $700, 6 hours $950, 8 hours $1,200 for up to 4 anglers. Rods, bait, tackle and fishing license included."
 permalink: /trips-rates/
 hero:
   image: /images/mask-group-84.webp
@@ -11,7 +11,7 @@ sections:
     bg_image: /images/mask-group-4.webp
     eyebrow: fishing trips
     heading: Key West Light Tackle Charters
-    text: ShadowCaster offers guided fishing trips throughout the shallow Backcountry and flats of Key West. These areas hold a wide range of species and provide calm, protected water year-round. Below is a quick overview of trip options, followed by complete details for anglers who want to understand the fishery more deeply.
+    text: ShadowCaster Charters offers guided fishing trips throughout the shallow Backcountry and flats of Key West. These areas hold a wide range of species and provide calm, protected water year-round. Below is a quick overview of trip options, followed by complete details for anglers who want to understand the fishery more deeply.
     image: /images/group-20-3.webp
     image_alt: Anglers with fish caught on a guided light tackle fishing trip in Key West
   - type: table
@@ -72,7 +72,7 @@ sections:
       - { title: Snappers, image: /images/group-36.webp, alt: Snapper illustration, text: "mangrove, mutton, yellowtail, schoolmaster, lane" }
       - { title: Jacks, image: /images/group-37-2-1.webp, alt: Jack illustration, text: "jack crevalle, bar jack, yellow jack, blue runner" }
       - { title: Permit, image: /images/group-39.webp, alt: Permit illustration, text: "shallow flats species, peak spring–summer" }
-      - { title: trout, image: /images/group-38.webp, alt: Sea trout illustration, text: "inshore staple, great for all skill levels, winter peak" }
+      - { title: Sea Trout, image: /images/group-38.webp, alt: Sea trout illustration, text: "inshore staple, great for all skill levels, winter peak" }
       - { title: Ladyfish, image: /images/group-40.webp, alt: Ladyfish illustration, text: "lookdowns, and other Backcountry species" }
   - type: cards
     style: bare
@@ -99,7 +99,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: tactics
-    heading: How We Fish Throughout The Year
+    heading: How We Fish Throughout the Year
     divider: false
     image: /images/group-76-2-2.webp
     image_alt: Anglers holding fish caught on a Key West charter

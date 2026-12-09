@@ -41,6 +41,11 @@ collections:
   - label: Main photo
     name: image
     widget: image
+  - label: Main photo description (for people who cannot see the photo)
+    name: image_alt
+    widget: string
+    required: false
+    hint: Say what is in the photo, e.g. Angler holding a snook on the boat.
   - label: Short summary (shown on report cards)
     name: excerpt
     widget: text
@@ -2348,6 +2353,14 @@ collections:
     - label: Instagram
       name: instagram
       widget: string
+    - label: Google Business Profile link
+      name: google_business
+      widget: string
+      required: false
+    - label: Tripadvisor listing link
+      name: tripadvisor
+      widget: string
+      required: false
     - label: FareHarbor booking link (used by every Book Now button)
       name: booking_url
       widget: string

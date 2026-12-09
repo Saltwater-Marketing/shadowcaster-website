@@ -4,6 +4,7 @@ date: 2010-11-28T20:21:11
 description: "Happy Holidays!!!!!!! We are having a great time here in Key West catching a variety of wintertime fish. With the drop in the water temperature the Big…"
 excerpt: "Happy Holidays!!!!!!! We are having a great time here in Key West catching a variety of wintertime fish. With the drop in the water temperature the Big Barracudas are flooding the flats just waiting to take well placed Tube Lure. Barracuda fishing in the…"
 image: /images/reports/2018-02-blue-skys.webp
+image_alt: "Two anglers holding a barracuda under a cloudy blue sky"
 categories: ["Keys Fishing Reports"]
 permalink: /blue-skies-cool-temps/
 ---

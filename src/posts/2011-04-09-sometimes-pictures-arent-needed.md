@@ -4,6 +4,7 @@ date: 2011-04-09T18:36:37
 description: "My son wanted to experience the thrill of catching a barracuda. He hooked fifteen, and landed twelve, in a six-hour flats trip with John. I have been…"
 excerpt: "My son wanted to experience the thrill of catching a barracuda. He hooked fifteen, and landed twelve, in a six-hour flats trip with John. I have been coming to Key West for eight years and have fished with five different flats guides – none could match…"
 image: /images/reports/2018-02-no-pics-needed.webp
+image_alt: "ShadowCaster Charters logo with a tarpon illustration over turquoise water"
 categories: ["Bonefish","Keys Fishing Reports","Permit Fishing","Tarpon Fishing"]
 permalink: /sometimes-pictures-arent-needed/
 ---

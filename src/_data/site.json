@@ -1,6 +1,6 @@
 {
-  "name": "ShadowCaster Keys Flats Fishing",
-  "short_name": "ShadowCaster",
+  "name": "ShadowCaster Charters",
+  "short_name": "ShadowCaster Charters",
   "url": "https://keysflatsfishing.com",
   "phone": "(305) 587-7669",
   "phone_link": "tel:+13055877669",
@@ -13,9 +13,11 @@
   "map_link": "https://maps.app.goo.gl/6rLmPS3jgsiAfRFb7",
   "map_embed": "https://www.google.com/maps?q=A%26B+Marina,+700+Front+St,+Key+West,+FL+33040&output=embed",
   "instagram": "https://www.instagram.com/shadowcaster_charters/",
+  "google_business": "https://maps.google.com/?cid=15130474079238402147",
+  "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g34345-d1897547-Reviews.html",
   "booking_url": "https://fareharbor.com/embeds/book/keysflatsfishing/items/?full-items=yes",
-  "footer_blurb": "World-class tarpon, permit and light tackle back country fishing in Key West with Captain John Smouse.",
-  "copyright": "Copyright © Captain John Smouse",
+  "footer_blurb": "Tarpon, permit and light tackle backcountry fishing in Key West with ShadowCaster Charters, guiding since 2004.",
+  "copyright": "Copyright © ShadowCaster Charters",
   "default_image": "/images/group-61-3-2.webp",
   "tracking": {
     "gtm": "GTM-P3JBGWXK"
@@ -42,10 +44,10 @@
     { "label": "Contact", "url": "/contact/" }
   ],
   "footer_links": [
-    { "label": "Key West Flat Fishing", "url": "/key-west-flat-fishing/" },
+    { "label": "Key West Flats Fishing", "url": "/key-west-flat-fishing/" },
     { "label": "About Captain John", "url": "/about/" },
     { "label": "Key West Fishing Reports", "url": "/fishing-reports/" },
-    { "label": "Charter Fishing Rates", "url": "/trips-rates/" },
-    { "label": "Book a Fishing Charter in Key West", "url": "/key-west-flat-fishing/" }
+    { "label": "Trips & Rates", "url": "/trips-rates/" },
+    { "label": "Book a Fishing Charter in Key West", "url": "https://fareharbor.com/embeds/book/keysflatsfishing/items/?full-items=yes" }
   ]
 }

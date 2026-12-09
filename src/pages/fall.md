@@ -4,7 +4,7 @@ seo_title: Fall Fishing in Key West | Mixed-Species Flats Action
 description: Fall fishing in Key West delivers consistent mixed-species action across flats, channels, and rock piles. Transitional conditions and active fish. Book now.
 permalink: /fall/
 hero:
-  title: "*Fall fishing* In Key West"
+  title: "*Fall Fishing* in Key West"
   image: /images/mask-group-52.webp
   eyebrow: September, October, November
 sections:
@@ -12,7 +12,7 @@ sections:
     bg: photo
     bg_image: /images/mask-group-4.webp
     eyebrow: Fall
-    heading: Fall fishing in key west
+    heading: Fall Fishing in Key West
     text: |-
       Fall brings some of the most dynamic shifts in weather and water conditions throughout the entire year in Key West. The intense heat of summer begins to fade, and the first cool fronts of the season start moving down from the mainland. These transitions create a variety of fishing opportunities across the Backcountry, channels, and shallow rock piles.
 
@@ -123,7 +123,7 @@ sections:
 
       **Capacity:** 1–4 anglers
 
-      **Included:** Rods, Reels, Tackle, Bait, Ice, and a Fully-Rigged Flats Vessel
+      **Included:** Rods, reels, tackle, bait, ice and a fully rigged flats boat
 
       **Catch Cleaning:** Included
     button: { label: Book Now }

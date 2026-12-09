@@ -4,6 +4,7 @@ date: 2025-10-22T14:52:52
 description: "October fishng in Key West on the ShadowCaster has remained HOT!!!!! We love this time of year for the variety of species we can target. The weather is…"
 excerpt: "October fishng in Key West on the ShadowCaster has remained HOT!!!!! We love this time of year for the variety of species we can target. The weather is cooling and the so are the water temps. That brings in the bait and along with it the fish!!!!…"
 image: /images/reports/2025-08-img-1684-scaled-1.webp
+image_alt: "Angler on the bow of the boat battling a fish with a bent rod in Key West"
 categories: []
 permalink: /october-key-west-fishing-and-november-fishing-forecast/
 ---

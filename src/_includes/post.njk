@@ -5,7 +5,7 @@ layout: base.njk
 <section class="post-hero"><h1>{{ title }}</h1><time datetime="{{ page.date | date_iso }}">{{ page.date | date_long }}</time></section>
 <section class="sec lazy-bg"><div class="wrap post-layout">
   <article class="post-body">
-    {%- if image %}<img src="{{ image }}" alt="{{ title }}" fetchpriority="high">{% endif %}
+    {%- if image %}<img src="{{ image }}" alt="{{ image_alt or (title | plain) }}" fetchpriority="high">{% endif %}
     {{ content | safe }}
   </article>
   <aside class="post-side">
@@ -22,5 +22,5 @@ layout: base.njk
     </ul>
   </aside>
 </div></section>
-{%- set s = { type: 'text', bg: 'sky', eyebrow: 'get started', heading: 'Plan Your Trip With ShadowCaster', divider: false, text: 'Whether you want steady mixed-species action, a calm day exploring the Backcountry, or a chance at tarpon during the migration, our captains will guide you through the best opportunities the season offers.', button: { label: 'Book a Key West Flats Fishing Charter' } } %}
+{%- set s = { type: 'text', bg: 'sky', eyebrow: 'get started', heading: 'Plan Your Trip With ShadowCaster Charters', divider: false, text: 'Whether you want steady mixed-species action, a calm day exploring the Backcountry, or a chance at tarpon during the migration, our captains will guide you through the best opportunities the season offers.', button: { label: 'Book a Key West Flats Fishing Charter' } } %}
 {% include "section.njk" %}

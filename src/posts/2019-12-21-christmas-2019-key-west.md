@@ -4,20 +4,21 @@ date: 2019-12-21T17:37:50
 description: "This month has been up and down with the weather. We are currently, as I write this, experiencing some days of 30+MPH winds and more rain than we are…"
 excerpt: "This month has been up and down with the weather. We are currently, as I write this, experiencing some days of 30+MPH winds and more rain than we are used to in December. But, we are almost out of this weather pattern. When the weather is right the Fishing…"
 image: /images/reports/2019-12-img-1393-e1576949196266-scaled.webp
+image_alt: "Angler holding a large grouper on the boat on a sunny day"
 categories: ["Backcountry Fishing","Barracuda","Bonefish","Fly Fishing","Keys Fishing Reports","Keys Flats Fishing","Permit Fishing","Sea Trout Fishing"]
 permalink: /christmas-2019-key-west/
 ---
 
 [
-![](/images/reports/2026-01-mask-group-116-4-3.webp)
+![Thin decorative torn paper edge graphic strip used as a divider](/images/reports/2026-01-mask-group-116-4-3.webp)
 ](https://keysflatsfishing.com/about/mask-group-116-4-3/)
 
 [
-![](/images/reports/2026-01-mask-group-119.webp)
+![Flats boat with anglers sitting on calm, hazy water near low islands](/images/reports/2026-01-mask-group-119.webp)
 ](https://keysflatsfishing.com/about/mask-group-119/)
 
 [
-![](/images/reports/2026-01-mask-group-116-3-2.webp)
+![Thin decorative torn paper edge graphic strip used as a divider](/images/reports/2026-01-mask-group-116-3-2.webp)
 ](https://keysflatsfishing.com/home/mask-group-116-3-2/)
 
 This month has been up and down with the weather.  We are currently, as I write this, experiencing some days of 30+MPH winds and more rain than we are used to in December.  But, we are almost out of this weather pattern.
