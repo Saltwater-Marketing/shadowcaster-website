@@ -266,6 +266,7 @@ collections:
       - { label: "Main photo", name: image, widget: image }
       - { label: "Main photo description (for people who cannot see the photo)", name: image_alt, widget: string, required: false, hint: "Say what is in the photo, e.g. Angler holding a snook on the boat." }
       - { label: "Short summary (shown on report cards)", name: excerpt, widget: text, required: false }
+      - { label: "Google title (optional)", name: seo_title, widget: string, required: false, hint: "Shown in Google results. About 50–60 characters. Leave empty to use the title." }
       - { label: "Google description", name: description, widget: text, required: false, hint: "About 140–155 characters. Leave empty to use the summary." }
       - { label: "Web address", name: permalink, widget: hidden, required: false }
       - { label: "Categories", name: categories, widget: hidden, required: false }
