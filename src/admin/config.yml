@@ -50,6 +50,11 @@ collections:
     name: excerpt
     widget: text
     required: false
+  - label: Google title (optional)
+    name: seo_title
+    widget: string
+    required: false
+    hint: Shown in Google results. About 50–60 characters. Leave empty to use the title.
   - label: Google description
     name: description
     widget: text
