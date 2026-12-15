@@ -30,6 +30,8 @@ Mangrove and yellowtail snapper showed up within minutes. Live baits with light 
 
 Midmorning, the jacks crashed the slick. Bent rods, screaming drags and a lot of laughing on deck. Several solid fish tested both anglers' arms.
 
+![Smiling angler on the boat holding up a jack, with pelicans in the water beside the boat](/images/reports/2026-12-jack-key-west.webp)
+
 ## Blacktip and Bull Sharks
 
 With snapper and jacks feeding behind the boat, the sharks weren't far off. Blacktips and a bull shark moved in as the chum line spread. We switched to heavier tackle with wire leaders and fresh cut bait.
@@ -47,3 +49,5 @@ The cold had pushed it into a warm pocket out of the wind. We took a quick photo
 After a front, look for the warmer pockets and deeper edges, and slow everything down. In gin clear water, light leaders and small baits get the bites. And check snook season and the regulations before you set out to target one.
 
 A front doesn't have to cancel a good day. Pick a half day, three quarter day or full day on [Trips & Rates](/trips-rates/), [book online](https://fareharbor.com/embeds/book/keysflatsfishing/items/?full-items=yes), or call Capt. John at [(305) 587-7669](tel:+13055877669).
+
+![Four anglers on the ShadowCaster holding up a big barracuda](/images/reports/2026-12-barracuda-key-west.webp)
