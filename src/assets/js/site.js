@@ -138,7 +138,7 @@
 // page (Google Ads counts the thank-you page). If the background send fails for any reason,
 // the form submits the normal way instead, which Netlify also accepts.
 (function () {
-  var form = document.querySelector('form[data-netlify][name="contact"]');
+  var form = document.querySelector('form[name="contact"]');
   if (!form || !window.fetch || !window.FormData || !window.URLSearchParams) return;
   form.addEventListener('submit', function (e) {
     if (form.dataset.sending) { e.preventDefault(); return; }
