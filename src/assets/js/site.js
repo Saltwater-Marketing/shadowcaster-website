@@ -134,24 +134,26 @@
   });
 })();
 
-// Contact form: send to FormSubmit in the background, then go straight to our own /thank-you/
-// page (so visitors never see formsubmit.co, and Google Ads can count the thank-you page).
-// If the background send fails for any reason, the form submits the normal way instead.
+// Contact form: send to Netlify Forms in the background, then go straight to our own /thank-you/
+// page (Google Ads counts the thank-you page). If the background send fails for any reason,
+// the form submits the normal way instead, which Netlify also accepts.
 (function () {
-  var form = document.querySelector('form[action^="https://formsubmit.co/"]');
-  if (!form || !window.fetch || !window.FormData) return;
+  var form = document.querySelector('form[data-netlify][name="contact"]');
+  if (!form || !window.fetch || !window.FormData || !window.URLSearchParams) return;
   form.addEventListener('submit', function (e) {
     if (form.dataset.sending) { e.preventDefault(); return; }
     e.preventDefault();
     form.dataset.sending = '1';
     var btn = form.querySelector('button[type="submit"] span'), label = btn && btn.textContent;
     if (btn) btn.textContent = 'Sending…';
-    var next = (form.querySelector('[name="_next"]') || {}).value || '/thank-you/';
-    function fallback() { if (btn) btn.textContent = label; form.submit(); }
-    fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
-      method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
-    }).then(function (r) { return r.json(); }).then(function (d) {
-      if (String(d && d.success) !== 'true') return fallback();
+    var next = form.getAttribute('action') || '/thank-you/';
+    function fallback() { delete form.dataset.sending; if (btn) btn.textContent = label; form.submit(); }
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString()
+    }).then(function (r) {
+      if (!r.ok) return fallback();
       (window.dataLayer = window.dataLayer || []).push({ event: 'contact_form_submit' });
       location.href = next;
     }).catch(fallback);
