@@ -1,13 +1,23 @@
 {%- from "icons.njk" import star, google, tripadvisor, verified -%}
 <div class="center"><div class="stars" aria-hidden="true" style="margin-bottom:14px">{% for n in range(5) %}{{ star() | safe }}{% endfor %}</div></div>
 <div class="sechead--grad">{% include "sechead.njk" %}</div>
+<div class="reviews-wrap" data-reviews>
+<div class="tiw__writebar">
+  <div class="tiw__write">
+    <button type="button" class="tiw__writebtn" aria-expanded="false">Write a review</button>
+    <div class="tiw__menu">
+      <a href="{{ reviews.google_review_url }}" target="_blank" rel="noopener">{{ google() | safe }}Google</a>
+      <a href="{{ reviews.tripadvisor_review_url }}" target="_blank" rel="noopener">{{ tripadvisor() | safe }}Tripadvisor</a>
+    </div>
+  </div>
+</div>
 {#- Google reviews load live from SWM's review service (same as the standard SWM Google reviews embed). -#}
 <div class="grw" data-grw="https://google-reviews.tech-740.workers.dev/reviews/shadowcaster-flats-fishing" data-name="{{ site.name }}" data-maps="{{ site.google_business }}">
   <div class="grw-root">
     <div class="grw-loading"><div class="grw-spinner"></div>Loading reviews...</div>
   </div>
 </div>
-<div class="tiw tiw--ta" data-reviews>
+<div class="tiw tiw--ta">
   <div class="tiw__head tiw__head--ta">
     <div class="tiw__summary">
       <p>{{ tripadvisor() | safe }}<strong>Tripadvisor</strong><span class="stars" role="img" aria-label="5 out of 5 stars">{% for n in range(5) %}{{ star() | safe }}{% endfor %}</span></p>
@@ -35,4 +45,5 @@
     </div>
     <button type="button" class="tiw__arrow tiw__arrow--next" data-dir="1" aria-label="Next reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
+</div>
 </div>

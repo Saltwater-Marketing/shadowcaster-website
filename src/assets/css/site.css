@@ -552,3 +552,5 @@ h1{font-size:var(--h1)} h2{font-size:var(--h2)} h3{font-size:var(--h3)} h4{font-
 @media (max-width:360px){.grw-page{grid-template-columns:1fr}}
 /* Tripadvisor block under the Google widget */
 .tiw__head--ta .tiw__summary p .ico-plat{width:22px;height:22px}
+.tiw__writebar{display:flex;justify-content:center;margin:0 auto 24px}
+.tiw__writebar .tiw__menu{right:auto;left:50%;transform:translateX(-50%)}
