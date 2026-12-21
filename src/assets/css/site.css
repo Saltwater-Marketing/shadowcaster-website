@@ -306,7 +306,7 @@ h1{font-size:var(--h1)} h2{font-size:var(--h2)} h3{font-size:var(--h3)} h4{font-
 .tiw__menu a{display:flex;align-items:center;gap:8px;padding:9px 12px;border-radius:4px;color:var(--ink);text-decoration:none;font-size:14px}
 .tiw__menu a:hover{background:#f2f4f7}
 .tiw__body{position:relative}
-.reviews__track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 26px;scrollbar-width:none}
+.reviews__track{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 26px;scrollbar-width:none}
 .reviews__track::-webkit-scrollbar{display:none}
 .review{scroll-snap-align:start;background:#fff;border-radius:8px;box-shadow:var(--tiw-shadow);padding:20px;font-size:15px;line-height:1.45;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s;min-height:232px}
 .review:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.14)}
@@ -501,3 +501,54 @@ h1{font-size:var(--h1)} h2{font-size:var(--h2)} h3{font-size:var(--h3)} h4{font-
 .share{flex-wrap:wrap;gap:8px 10px}
 .share a{font:600 14px/1 var(--sans);text-decoration:none;border:2px solid var(--blue);color:var(--blue);padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
 .share a:hover{background:var(--blue);color:#fff}
+
+/* Google reviews widget (SWM Google reviews embed, loads live). Grey text swapped for the site's text colour. */
+.grw{--grw-card:#f8f9fa;--grw-card-b:#e9ecef;--grw-hi:#1a1a2e;--grw-mid:var(--text);--grw-lo:var(--text);--grw-accent:#4285f4;--grw-star:#f5a623;--grw-div:rgba(0,0,0,.08);background:#fff;border-radius:16px;padding:24px;width:100%;max-width:1230px;margin:0 auto 40px;border:1px solid var(--grw-div);font-family:var(--sans);line-height:1.4;color:var(--grw-hi)}
+.grw *{box-sizing:border-box}
+.grw-root{min-height:360px}
+.grw-header{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.grw-header-left{display:flex;align-items:center;gap:14px}
+.grw-glogo{background:#fff;border-radius:8px;padding:5px 10px;font-size:17px;font-weight:700;letter-spacing:-1px;line-height:1;flex-shrink:0;border:1px solid var(--grw-div);font-family:Arial,sans-serif}
+.grw .gb{color:#4285f4}.grw .gr{color:#ea4335}.grw .gy{color:#fbbc05}.grw .gg{color:#34a853}
+.grw-biz{font-size:15px;font-weight:600;color:var(--grw-hi)}
+.grw-summary{display:flex;align-items:center;gap:7px;margin-top:5px;flex-wrap:wrap}
+.grw-score{font-size:24px;font-weight:600;color:var(--grw-hi);line-height:1}
+.grw-stars,.grw-cs{display:flex;gap:2px}
+.grw-star{width:16px;height:16px;fill:var(--grw-star)}
+.grw-count{font-size:12px;color:var(--grw-lo)}
+.grw-cta{display:inline-flex;align-items:center;gap:5px;font-size:12px;line-height:1.4;color:#1a5fd0;border:1px solid rgba(66,133,244,.3);border-radius:20px;padding:5px 14px;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:background .15s;font-family:var(--sans)}
+.grw-cta:hover{background:rgba(66,133,244,.08)}
+.grw-hr{border:none;border-top:1px solid var(--grw-div);margin:0 0 20px}
+.grw-stage-wrap{position:relative}
+.grw-stage{position:relative;min-height:200px;overflow:hidden}
+.grw-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:10;width:36px;height:36px;border-radius:50%;background:#eef0f2;border:1px solid var(--grw-div);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s;color:var(--grw-hi);padding:0}
+.grw-arrow:hover{background:#e2e5e8}
+.grw-arrow--left{left:-18px}.grw-arrow--right{right:-18px}
+.grw-arrow svg{width:16px;height:16px;fill:currentColor}
+.grw-page{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;opacity:0;transition:opacity .6s ease;pointer-events:none;position:absolute;top:0;left:0;width:100%}
+.grw-page.visible{opacity:1;pointer-events:auto;position:relative}
+.grw-card{background:var(--grw-card);border-radius:12px;padding:14px;border:1px solid var(--grw-card-b);display:flex;flex-direction:column;gap:10px}
+.grw-card-top{display:flex;align-items:center;gap:10px}
+.grw-avatar,.grw-avatar--img{width:36px;height:36px;border-radius:50%;flex-shrink:0}
+.grw-avatar{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600}
+.grw-avatar--img{object-fit:cover;display:block}
+.grw-name{font-size:13px;font-weight:600;color:var(--grw-hi);line-height:1.2}
+.grw-meta{display:flex;align-items:center;gap:6px;margin-top:3px;flex-wrap:wrap}
+.grw-cs{gap:1px}
+.grw-cstar{width:11px;height:11px;fill:var(--grw-star)}
+.grw-date{font-size:11px;color:var(--grw-lo)}
+.grw-text{margin:0;font-size:12px;color:var(--grw-mid);line-height:1.65;display:-webkit-box;-webkit-line-clamp:4;line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.grw-progress-wrap{height:2px;background:var(--grw-div);border-radius:2px;margin-top:16px;overflow:hidden}
+.grw-progress{height:100%;background:var(--grw-accent);border-radius:2px;width:0%}
+.grw-dots{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:14px}
+.grw-dot{width:7px;height:7px;border-radius:50%;background:#b9c0c8;border:none;padding:0;cursor:pointer;transition:background .25s,transform .25s}
+.grw-dot.active{background:var(--grw-accent);transform:scale(1.35)}
+.grw-footer{margin-top:14px;text-align:center;font-size:10px;color:var(--grw-lo)}
+.grw-loading{display:flex;align-items:center;justify-content:center;gap:10px;padding:48px 0;color:var(--grw-lo);font-size:14px}
+.grw-spinner{width:20px;height:20px;border-radius:50%;border:2px solid var(--grw-div);border-top-color:var(--grw-accent);animation:grw-spin .75s linear infinite}
+@keyframes grw-spin{to{transform:rotate(360deg)}}
+.grw-error{text-align:center;color:#b42318;padding:32px 20px;font-size:13px;line-height:1.6}
+@media (max-width:580px){.grw{padding:18px}.grw-arrow--left{left:-12px}.grw-arrow--right{right:-12px}.grw-arrow{width:30px;height:30px}}
+@media (max-width:360px){.grw-page{grid-template-columns:1fr}}
+/* Tripadvisor block under the Google widget */
+.tiw__head--ta .tiw__summary p .ico-plat{width:22px;height:22px}

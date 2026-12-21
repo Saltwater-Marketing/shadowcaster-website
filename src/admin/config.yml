@@ -2275,7 +2275,7 @@ collections:
     - label: Tripadvisor 'write a review' link
       name: tripadvisor_review_url
       widget: string
-    - label: Reviews shown on the site
+    - label: Tripadvisor reviews shown on the site (Google reviews load automatically from Google)
       name: reviews
       widget: list
       summary: '{{fields.name}} ({{fields.platform}})'
@@ -2290,8 +2290,8 @@ collections:
         name: platform
         widget: select
         options:
-        - Google
         - Tripadvisor
+        default: Tripadvisor
       - label: Review title (Tripadvisor)
         name: title
         widget: string

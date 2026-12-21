@@ -320,9 +320,9 @@ collections:
           - { label: "Total number of reviews", name: count, widget: number }
           - { label: "Google 'write a review' link", name: google_review_url, widget: string }
           - { label: "Tripadvisor 'write a review' link", name: tripadvisor_review_url, widget: string }
-          - { label: "Reviews shown on the site", name: reviews, widget: list, summary: "{{fields.name}} ({{fields.platform}})", fields: [
+          - { label: "Tripadvisor reviews shown on the site (Google reviews load automatically from Google)", name: reviews, widget: list, summary: "{{fields.name}} ({{fields.platform}})", fields: [
               { label: "Name", name: name, widget: string }, { label: "Date", name: date, widget: string },
-              { label: "Platform", name: platform, widget: select, options: [Google, Tripadvisor] },
+              { label: "Platform", name: platform, widget: select, options: [Tripadvisor], default: Tripadvisor },
               { label: "Review title (Tripadvisor)", name: title, widget: string, required: false }, { label: "Review", name: text, widget: text },
               { label: "Reviewer photo (small, square)", name: avatar, widget: image, required: false }, { label: "Trip photo", name: photo, widget: image, required: false } ] }
       - name: site
