@@ -1,32 +1,27 @@
 {%- from "icons.njk" import star, google, tripadvisor, verified -%}
 <div class="center"><div class="stars" aria-hidden="true" style="margin-bottom:14px">{% for n in range(5) %}{{ star() | safe }}{% endfor %}</div></div>
 <div class="sechead--grad">{% include "sechead.njk" %}</div>
-<div class="reviews-wrap" data-reviews>
-<div class="tiw__writebar">
-  <div class="tiw__write">
-    <button type="button" class="tiw__writebtn" aria-expanded="false">Write a review</button>
-    <div class="tiw__menu">
-      <a href="{{ reviews.google_review_url }}" target="_blank" rel="noopener">{{ google() | safe }}Google</a>
-      <a href="{{ reviews.tripadvisor_review_url }}" target="_blank" rel="noopener">{{ tripadvisor() | safe }}Tripadvisor</a>
+<div class="tiw" data-reviews data-google-feed="https://google-reviews.tech-740.workers.dev/reviews/shadowcaster-flats-fishing">
+  <div class="tiw__head">
+    <div class="tiw__tabs" role="tablist" aria-label="Filter reviews by site">
+      <button type="button" role="tab" aria-selected="true" data-src="all">All reviews</button>
+      <button type="button" role="tab" aria-selected="false" data-src="Google">{{ google() | safe }}Google</button>
+      <button type="button" role="tab" aria-selected="false" data-src="Tripadvisor">{{ tripadvisor() | safe }}Tripadvisor</button>
     </div>
-  </div>
-</div>
-{#- Google reviews load live from SWM's review service (same as the standard SWM Google reviews embed). -#}
-<div class="grw" data-grw="https://google-reviews.tech-740.workers.dev/reviews/shadowcaster-flats-fishing" data-name="{{ site.name }}" data-maps="{{ site.google_business }}">
-  <div class="grw-root">
-    <div class="grw-loading"><div class="grw-spinner"></div>Loading reviews...</div>
-  </div>
-</div>
-<div class="tiw tiw--ta">
-  <div class="tiw__head tiw__head--ta">
     <div class="tiw__summary">
-      <p>{{ tripadvisor() | safe }}<strong>Tripadvisor</strong><span class="stars" role="img" aria-label="5 out of 5 stars">{% for n in range(5) %}{{ star() | safe }}{% endfor %}</span></p>
-      <a class="grw-cta" href="{{ site.tripadvisor }}" target="_blank" rel="noopener">See all reviews &#8599;</a>
+      <p><strong>Excellent</strong><span class="stars" role="img" aria-label="{{ reviews.rating }} out of 5 stars">{% for n in range(5) %}{{ star() | safe }}{% endfor %}</span><strong>{{ reviews.rating }}</strong><span class="tiw__sep" aria-hidden="true"></span><strong>{{ (reviews.count // 50) * 50 }}+ reviews on Google and Tripadvisor</strong></p>
+      <div class="tiw__write">
+        <button type="button" class="tiw__writebtn" aria-expanded="false">Write a review</button>
+        <div class="tiw__menu">
+          <a href="{{ reviews.google_review_url }}" target="_blank" rel="noopener">{{ google() | safe }}Google</a>
+          <a href="{{ reviews.tripadvisor_review_url }}" target="_blank" rel="noopener">{{ tripadvisor() | safe }}Tripadvisor</a>
+        </div>
+      </div>
     </div>
   </div>
   <div class="tiw__body">
     <button type="button" class="tiw__arrow tiw__arrow--prev" data-dir="-1" aria-label="Previous reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <div class="reviews__track" tabindex="0" role="region" aria-label="Tripadvisor reviews">
+    <div class="reviews__track" tabindex="0" role="region" aria-label="Customer reviews">
     {%- for r in reviews.reviews %}{% if r.platform == "Tripadvisor" %}
       <article class="review" data-src="{{ r.platform }}">
         <div class="review__top">
@@ -45,5 +40,18 @@
     </div>
     <button type="button" class="tiw__arrow tiw__arrow--next" data-dir="1" aria-label="Next reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
-</div>
+  {#- Google reviews load live from SWM's review service; site.js copies this card for each one and mixes them with the Tripadvisor cards. -#}
+  <template class="tiw__gcard">
+    <article class="review" data-src="Google">
+      <div class="review__top">
+        <span class="review__avatar review__avatar--letter" aria-hidden="true"></span>
+        <div class="review__who"><div class="review__name"></div><div class="review__date"></div></div>
+        <span class="review__src" title="Posted on Google">{{ google() | safe }}<span class="sr-only">Posted on Google</span></span>
+      </div>
+      <div class="review__stars"><span class="stars" role="img">{% for n in range(5) %}{{ star() | safe }}{% endfor %}</span>{{ verified() | safe }}</div>
+      <div class="review__content"><p class="review__text"></p></div>
+      <button class="review__more" type="button">Read more</button>
+    </article>
+  </template>
+  <p class="tiw__links"><a href="{{ site.google_business }}" target="_blank" rel="noopener">See all Google reviews</a><a href="{{ site.tripadvisor }}" target="_blank" rel="noopener">See all Tripadvisor reviews</a></p>
 </div>

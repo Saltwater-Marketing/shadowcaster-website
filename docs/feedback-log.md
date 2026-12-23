@@ -114,3 +114,10 @@ Brief from the SWM team. Ground rules given: new branch and deploy preview, no m
 - Fixed while there: hidden screen-reader labels in the review cards let the page be scrolled sideways by script (already the case on the live site). `missed rule` (pre-share check: nothing scrolls sideways).
 - **"put back the write a review please it's important. then push it all live then send me the link for review"**: the "Write a review" button (Google and Tripadvisor options) is back, centred above the Google widget. `missed rule`: don't remove a working feature that wasn't part of the ask. The account owner asked for this directly, so it merges to `main` without Andre's preview review (overrides the normal rule for this release only).
 - **"make that change please"**: the Google option under "Write a review" now goes to Google's own review link (`search.google.com/local/writereview`, same place ID) instead of the Trustindex address, so it keeps working if Trustindex is cancelled. Published straight to `main` at the account owner's request.
+
+## 2026-12-23: Google and Tripadvisor reviews back together
+
+- **Capt. John, Dec 21: "I liked the old way Google and TripAdvisor reviews were together. It showed 5star for over 300 reviews. Now just shows google number 186"**. He has no Trustindex login (Dec 23), so the old layout is rebuilt here: All / Google / Tripadvisor tabs, one slider, and a combined bar. `missed rule`: a redesign of a section keeps what it already showed.
+- Google reviews still load live from SWM's review service (newest 40 with text), two Google cards to each Tripadvisor card. If the feed is down, the Tripadvisor cards still show and the Google tab hides.
+- The bar reads "350+ reviews on Google and Tripadvisor": `count` in `reviews.json` (359, from the old Trustindex widget, Nov 2026) rounded down to the nearest 50. Raise `count` by hand when the combined total grows. Tripadvisor reviews are still added by hand in Decap.
+- Write a review button kept. Grey review dates and "Read more" text now use the site's text colour.
