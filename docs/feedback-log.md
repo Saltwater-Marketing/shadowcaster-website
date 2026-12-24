@@ -122,9 +122,10 @@ Brief from the SWM team. Ground rules given: new branch and deploy preview, no m
 - The bar reads "350+ reviews on Google and Tripadvisor": `count` in `reviews.json` (359, from the old Trustindex widget, Nov 2026) rounded down to the nearest 50. Raise `count` by hand when the combined total grows. Tripadvisor reviews are still added by hand in Decap.
 - Write a review button kept. Grey review dates and "Read more" text now use the site's text colour.
 
-## 2026-12-23: FAQ additions (branch `faq-additions`, waiting on Andre's OK)
+## 2026-12-23: FAQ additions (approved and published)
 
 - Andre' approved the cost and what-will-we-catch entries once prices were confirmed. Prices match the Dec 8 FareHarbor check logged above ($700, $950, $1,200; taxes and fees added at checkout, so the cost answer says so).
 - Six more entries use the answers Capt. John gave in Dec 2026, first drafted on `stage-1-faq`: weather, restaurants, kids, experience, seasickness, what to bring and wear.
+- Andre', Dec 23: **"yes make it live"** for all eight answers, using the Dec 8 price check.
 - Left out: "How Does The Evening Tarpon Trip Work?" until Capt. John gives the price and how guests book it.
 - If prices change in Settings > Trips & Prices, update the cost FAQ and the Trips & Rates description by hand.
